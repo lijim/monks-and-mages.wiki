@@ -1,0 +1,2 @@
+- Private rooms
+- Authenticated experience w/ player levels (unlock avatars, etc.), saved decks, etc.
