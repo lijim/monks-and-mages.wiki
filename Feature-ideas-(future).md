@@ -1,2 +1,3 @@
 - Private rooms
 - Authenticated experience w/ player levels (unlock avatars, etc.), saved decks, etc.
+- Best of 3 mode
