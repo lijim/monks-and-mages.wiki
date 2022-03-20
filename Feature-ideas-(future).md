@@ -3,3 +3,6 @@
 - Best of 3 mode
 - Sideboards
 - Win state
+
+Tech infra
+- handling offline / disconnection better
