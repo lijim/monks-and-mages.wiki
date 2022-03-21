@@ -3,6 +3,7 @@
 - Best of 3 mode
 - Sideboards
 - Win state
+- Better graveyard interactions: https://github.com/lijim/monks-and-mages/issues/93
 
 Tech infra
 - handling offline / disconnection better
