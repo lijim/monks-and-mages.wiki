@@ -4,6 +4,7 @@
 - Sideboards
 - Win state
 - Better graveyard interactions: https://github.com/lijim/monks-and-mages/issues/93
+- Auto-pay for cards
 
 Tech infra
 - handling offline / disconnection better
