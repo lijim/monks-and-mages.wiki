@@ -5,7 +5,7 @@
 - Win state
 - Better graveyard interactions: https://github.com/lijim/monks-and-mages/issues/93
 - Auto-pay for cards
-- 2v2 with shared resources
+- 2v2 with shared resources (1-4-3-2 turn order)
 
 Tech infra
 - handling offline / disconnection better
