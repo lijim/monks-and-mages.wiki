@@ -8,7 +8,7 @@
 - 2v2 with shared resources (1-4-3-2 turn order)
 
 Ease of life features (suggested by @rainddjohn)
-- tap all basics button
+- tap all basics button (with a hotkey)
 - make the pass turn button bigger
 - add a hotkey for pass turn
 - hotkeys for lands possibly?
