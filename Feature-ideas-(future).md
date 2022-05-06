@@ -6,7 +6,12 @@
 - Better graveyard interactions: https://github.com/lijim/monks-and-mages/issues/93
 - Auto-pay for cards
 - 2v2 with shared resources (1-4-3-2 turn order)
+
+Ease of life features (suggested by @rainddjohn)
 - tap all basics button
+- make the pass turn button bigger
+- add a hotkey for pass turn
+- hotkeys for lands possibly?
 
 Tech infra
 - handling offline / disconnection better
