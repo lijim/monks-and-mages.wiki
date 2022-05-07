@@ -9,6 +9,7 @@
 - Merrier rallier -> draws based on # of differently named unit cards you have
 - Nerf quarry worker to 1 generic + 1 iron or make him a 0/1
 - canyon elite is OP
+- mono color is very strong right now
 
 Ease of life features (suggested by @rainddjohn)
 - tap all basics button (with a hotkey)
