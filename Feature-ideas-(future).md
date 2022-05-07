@@ -10,6 +10,7 @@
 - Nerf quarry worker to 1 generic + 1 iron or make him a 0/1
 - canyon elite is OP
 - mono color is very strong right now
+- shuffle your X cards into target player's deck (e.g. shuffle your tea cards)
 
 Ease of life features (suggested by @rainddjohn)
 - tap all basics button (with a hotkey)
