@@ -7,7 +7,8 @@
 - Auto-pay for cards
 - 2v2 with shared resources (1-4-3-2 turn order)
 - Merrier rallier -> draws based on # of differently named unit cards you have
-- Nerf quarry worker to 1 generic + 1 iron
+- Nerf quarry worker to 1 generic + 1 iron or make him a 0/1
+- canyon elite is OP
 
 Ease of life features (suggested by @rainddjohn)
 - tap all basics button (with a hotkey)
