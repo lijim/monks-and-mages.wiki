@@ -6,6 +6,7 @@
 - Better graveyard interactions: https://github.com/lijim/monks-and-mages/issues/93
 - Auto-pay for cards
 - 2v2 with shared resources (1-4-3-2 turn order)
+- Merrier rallier -> draws based on # of differently named unit cards you have
 
 Ease of life features (suggested by @rainddjohn)
 - tap all basics button (with a hotkey)
