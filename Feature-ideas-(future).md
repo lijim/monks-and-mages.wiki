@@ -13,6 +13,7 @@
 - shuffle your X cards into target player's deck (e.g. shuffle your tea cards)
 - 1 v 1 draft mode, 6 packs of 15, draw 1 burn 2
 - flicker effect
+- https://scryfall.com/card/m14/71/sensory-deprivation < blue swords to plowshares
 
 Ease of life features (suggested by @rainddjohn)
 - tap all basics button (with a hotkey)
