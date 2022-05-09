@@ -21,5 +21,10 @@ Ease of life features (suggested by @rainddjohn)
 - add a hotkey for pass turn
 - hotkeys for lands possibly?
 
+display soldier / ranged / magical with a tooltip
+
+<img width="176" alt="Screen Shot 2022-05-09 at 1 17 16 AM" src="https://user-images.githubusercontent.com/1839462/167345091-f23c1f4c-bcdc-4d67-8518-fdbbe7193e36.png">
+
+
 Tech infra
 - handling offline / disconnection better
